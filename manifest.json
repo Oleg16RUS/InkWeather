@@ -1,0 +1,8 @@
+{
+  "app_id":"inkweather", "display_name":"Ink Weather",
+  "version":"1.1.1", "author":"InkWeather",
+  "description":"Weather clock for X4 Pro / 8 languages",
+  "api":"2.33", "entry":"index.lua", "permissions":["net"],
+  "display":{"orientation":"portrait"},
+  "lockscreen":{"enabled":true,"entry":"lockscreen.lua","interval_sec":60,"net":true,"net_interval_sec":60}
+}

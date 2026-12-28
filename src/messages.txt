@@ -1,0 +1,137 @@
+id|ru|en|de|fr|es|it|pt|zh
+native|Русский|English|Deutsch|Français|Español|Italiano|Português|简体中文
+language|Язык|Language|Sprache|Langue|Idioma|Lingua|Idioma|语言
+city|Город|City|Stadt|Ville|Ciudad|Città|Cidade|城市
+weather|Обновление погоды|Weather updates|Wetteraktualisierung|Mise à jour météo|Actualización del tiempo|Aggiornamento meteo|Atualização do tempo|天气更新
+clock|Обновление часов|Clock updates|Uhraktualisierung|Mise à jour de l’heure|Actualización del reloj|Aggiornamento orologio|Atualização do relógio|时钟更新
+picture|Изображение|Picture|Bild|Image|Imagen|Immagine|Imagem|图片
+screen|Экран блокировки|Lock screen|Sperrbildschirm|Écran de verrouillage|Pantalla de bloqueo|Schermata di blocco|Tela de bloqueio|锁屏
+disable|Отключить заставку|Disable lock screen|Sperrbild deaktivieren|Désactiver l’écran météo|Desactivar la pantalla del tiempo|Disattiva la schermata meteo|Desativar a tela do tempo|停用天气锁屏
+enable|Назначить заставкой|Set as lock screen|Als Sperrbild festlegen|Utiliser comme écran de verrouillage|Usar como pantalla de bloqueo|Usa come schermata di blocco|Usar como tela de bloqueio|设为锁屏
+preview|Просмотр|Preview|Vorschau|Aperçu|Vista previa|Anteprima|Prévia|预览
+exit|Выход|Exit|Beenden|Quitter|Salir|Esci|Sair|退出
+refresh|Обновить|Refresh|Aktualisieren|Actualiser|Actualizar|Aggiorna|Atualizar|刷新
+back|Назад|Back|Zurück|Retour|Volver|Indietro|Voltar|返回
+manual|Только вручную|Manual only|Nur manuell|Manuellement|Solo manual|Solo manuale|Só manualmente|仅手动
+minutes| мин| min| Min.| min| min| min| min| 分钟
+hours| ч| h| Std.| h| h| h| h| 小时
+lockError|Заставка недоступна|Lock screen unavailable|Sperrbild nicht verfügbar|Écran de verrouillage indisponible|Pantalla de bloqueo no disponible|Schermata di blocco non disponibile|Tela de bloqueio indisponível|锁屏不可用
+cityName|Название города|City name|Stadtname|Nom de la ville|Nombre de la ciudad|Nome della città|Nome da cidade|城市名称
+length|Введите от 2 до 64 букв|Enter 2 to 64 letters|2 bis 64 Zeichen eingeben|Saisir 2 à 64 caractères|Introduce de 2 a 64 caracteres|Inserisci da 2 a 64 caratteri|Digite de 2 a 64 caracteres|请输入 2 到 64 个字符
+noCity|Город не найден|No cities found|Keine Stadt gefunden|Aucune ville trouvée|No se encontró la ciudad|Nessuna città trovata|Nenhuma cidade encontrada|未找到城市
+keyboard|Клавиатура недоступна|Keyboard unavailable|Tastatur nicht verfügbar|Clavier indisponible|Teclado no disponible|Tastiera non disponibile|Teclado indisponível|键盘不可用
+loading|Загрузка…|Loading…|Laden…|Chargement…|Cargando…|Caricamento…|Carregando…|加载中…
+noData|Нет данных · обновите прогноз|No data · refresh weather|Keine Daten · Wetter aktualisieren|Aucune donnée · actualisez la météo|Sin datos · actualiza el pronóstico|Nessun dato · aggiorna il meteo|Sem dados · atualize a previsão|暂无数据，请刷新天气
+updated|Обновлено |Updated |Aktualisiert |Mise à jour |Actualizado |Aggiornato |Atualizado |更新时间 
+results|Результаты|Results|Ergebnisse|Résultats|Resultados|Risultati|Resultados|搜索结果
+selected|Выбран город · |Selected city · |Gewählte Stadt · |Ville choisie · |Ciudad elegida · |Città scelta · |Cidade escolhida · |当前城市 · 
+find|Найти город|Find city|Stadt suchen|Chercher une ville|Buscar ciudad|Cerca città|Buscar cidade|搜索城市
+wifi|При доступном Wi-Fi|When Wi-Fi is available|Wenn WLAN verfügbar ist|Quand le Wi-Fi est disponible|Cuando haya wifi disponible|Quando il Wi-Fi è disponibile|Quando houver Wi-Fi|连接 Wi-Fi 时
+timezone|Часовой пояс выбранного города|Time zone of the selected city|Zeitzone der gewählten Stadt|Fuseau horaire de la ville choisie|Zona horaria de la ciudad elegida|Fuso orario della città scelta|Fuso horário da cidade escolhida|所选城市的时区
+next1|Прогноз появится на экране при|Weather appears on the next clock|Das Wetter erscheint bei der nächsten|La météo s’affichera à la prochaine|El pronóstico aparecerá en la siguiente|Il meteo apparirà al primo aggiornamento|A previsão aparecerá na próxima|达到设定的时间间隔后，
+next2|следующем обновлении часов.|update after the selected interval.|Uhraktualisierung nach Ablauf des Intervalls.|mise à jour après le délai choisi.|actualización del reloj tras el intervalo.|dell’orologio dopo l’intervallo scelto.|atualização do relógio após o intervalo.|下次刷新时钟时将显示天气。
+chooseFile|Выбрать файл|Choose file|Datei wählen|Choisir un fichier|Elegir archivo|Scegli file|Escolher arquivo|选择文件
+layout|Размещение|Layout|Darstellung|Affichage|Ajuste|Adattamento|Ajuste|显示方式
+filenames|Имена файлов · a–z, 0–9, точка, - и _|File names · a–z, 0–9, dot, - and _|Dateinamen · a–z, 0–9, Punkt, - und _|Noms de fichier · a–z, 0–9, point, - et _|Nombres · a–z, 0–9, punto, - y _|Nomi dei file · a–z, 0–9, punto, - e _|Nomes · a–z, 0–9, ponto, - e _|文件名 · a–z、0–9、点、- 和 _
+limits|До 192 КБ и 460 800 пикселей|Up to 192 KiB and 460,800 pixels|Bis zu 192 KiB und 460.800 Pixel|192 Kio et 460 800 pixels maximum|Hasta 192 KiB y 460 800 píxeles|Fino a 192 KiB e 460.800 pixel|Até 192 KiB e 460.800 pixels|最大 192 KiB，最多 460,800 像素
+files|Файлы|Files|Dateien|Fichiers|Archivos|File|Arquivos|文件
+displayError|Ошибка экрана|Display error|Anzeigefehler|Erreur d’affichage|Error de pantalla|Errore di visualizzazione|Erro de exibição|显示错误
+mode1|Масштабировать|Fit|Einpassen|Adapter|Ajustar|Adatta|Ajustar|等比缩放
+mode2|Растянуть|Stretch|Strecken|Étirer|Estirar|Allunga|Esticar|拉伸
+mode3|Без изменений|Original size|Originalgröße|Taille réelle|Tamaño original|Dimensioni originali|Tamanho original|原始大小
+note1|Сохранить пропорции|Keep aspect ratio|Seitenverhältnis beibehalten|Conserver les proportions|Mantener las proporciones|Mantieni le proporzioni|Manter proporções|保持原始比例
+note2|Заполнить всю область|Fill the entire area|Gesamte Fläche ausfüllen|Remplir toute la zone|Rellenar toda la zona|Riempi tutta l’area|Preencher toda a área|填满整个区域
+note3|Обрезать края по центру|Centre crop without scaling|Mittig ohne Skalierung zuschneiden|Recadrer au centre sans redimensionner|Recortar al centro sin cambiar el tamaño|Ritaglia al centro senza ridimensionare|Cortar no centro sem redimensionar|居中裁剪，不缩放
+saveError|Ошибка записи настроек|Could not save settings|Speichern fehlgeschlagen|Échec de l’enregistrement|Error al guardar los ajustes|Errore nel salvataggio delle impostazioni|Erro ao salvar configurações|无法保存设置
+network|Ошибка сети или ответа|Network or response error|Netzwerk- oder Antwortfehler|Erreur de réseau ou de réponse|Error de red o de respuesta|Errore di rete o di risposta|Erro de rede ou de resposta|网络或响应错误
+dataError|Ошибка данных|Data error|Datenfehler|Erreur de données|Error de datos|Errore nei dati|Erro nos dados|数据错误
+checkTime|Проверьте часы устройства|Check the device clock|Gerätezeit prüfen|Vérifiez l’heure de l’appareil|Revisa la hora del dispositivo|Controlla l’ora del dispositivo|Verifique a hora do dispositivo|请检查设备时间
+noForecast|Нет данных прогноза|Forecast unavailable|Keine Wetterdaten|Prévisions indisponibles|Pronóstico no disponible|Previsioni non disponibili|Previsão indisponível|暂无天气数据
+notSaved|Не удалось сохранить прогноз|Forecast not saved|Wetterdaten nicht gespeichert|Prévisions non enregistrées|No se guardó el pronóstico|Previsioni non salvate|Previsão não salva|未能保存天气预报
+speed| м/с| m/s| m/s| m/s| m/s| m/s| m/s| 米/秒
+temp|Темп. |Temp. |Temp. |Temp. |Temp. |Temp. |Temp. |气温 
+now|сейчас|now|jetzt|actuel|ahora|ora|agora|现在
+locked|Заблокировано|Locked|Gesperrt|Verrouillé|Bloqueado|Bloccato|Bloqueado|已锁定
+open|Откройте Ink Weather|Open Ink Weather|Ink Weather öffnen|Ouvrez Ink Weather|Abre Ink Weather|Apri Ink Weather|Abra o Ink Weather|打开 Ink Weather
+w1|Ясно|Clear|Klar|Dégagé|Despejado|Sereno|Céu limpo|晴
+w2|Малооблачно|Partly cloudy|Wolkig|Peu nuageux|Poco nuboso|Poco nuvoloso|Poucas nuvens|少云
+w3|Облачно|Cloudy|Bedeckt|Couvert|Nublado|Nuvoloso|Nublado|阴
+w4|Туман|Fog|Nebel|Brouillard|Niebla|Nebbia|Nevoeiro|雾
+w5|Морось|Drizzle|Nieselregen|Bruine|Llovizna|Pioviggine|Garoa|毛毛雨
+w6|Дождь|Rain|Regen|Pluie|Lluvia|Pioggia|Chuva|雨
+w7|Снег|Snow|Schnee|Neige|Nieve|Neve|Neve|雪
+w8|Гроза|Storm|Gewitter|Orage|Tormenta|Temporale|Trovoada|雷雨
+w9|Гололёд|Freezing rain|Eisregen|Pluie glacée|Lluvia helada|Gelicidio|Chuva gelada|冻雨
+w10|Ливень|Showers|Schauer|Averses|Chubascos|Rovesci|Pancadas|阵雨
+w11|Град|Hail|Hagel|Grêle|Granizo|Grandine|Granizo|冰雹
+c1|Москва|Moscow|Moskau|Moscou|Moscú|Mosca|Moscou|莫斯科
+c2|Санкт-Петербург|Saint Petersburg|Sankt Petersburg|Saint-Pétersbourg|San Petersburgo|San Pietroburgo|São Petersburgo|圣彼得堡
+c3|Казань|Kazan|Kasan|Kazan|Kazán|Kazan|Kazan|喀山
+c4|Нижний Новгород|Nizhny Novgorod|Nischni Nowgorod|Nijni Novgorod|Nizhni Nóvgorod|Nižnij Novgorod|Níjni Novgorod|下诺夫哥罗德
+c5|Калининград|Kaliningrad|Kaliningrad|Kaliningrad|Kaliningrado|Kaliningrad|Kaliningrado|加里宁格勒
+c6|Ростов-на-Дону|Rostov-on-Don|Rostow am Don|Rostov-sur-le-Don|Rostov del Don|Rostov sul Don|Rostov do Don|顿河畔罗斯托夫
+c7|Краснодар|Krasnodar|Krasnodar|Krasnodar|Krasnodar|Krasnodar|Krasnodar|克拉斯诺达尔
+c8|Сочи|Sochi|Sotschi|Sotchi|Sochi|Soči|Sochi|索契
+c9|Мурманск|Murmansk|Murmansk|Mourmansk|Múrmansk|Murmansk|Murmansk|摩尔曼斯克
+c10|Самара|Samara|Samara|Samara|Samara|Samara|Samara|萨马拉
+c11|Екатеринбург|Yekaterinburg|Jekaterinburg|Iekaterinbourg|Ekaterimburgo|Ekaterinburg|Ecaterimburgo|叶卡捷琳堡
+c12|Новосибирск|Novosibirsk|Nowosibirsk|Novossibirsk|Novosibirsk|Novosibirsk|Novosibirsk|新西伯利亚
+c13|Красноярск|Krasnoyarsk|Krasnojarsk|Krasnoïarsk|Krasnoyarsk|Krasnojarsk|Krasnoiarsk|克拉斯诺亚尔斯克
+c14|Иркутск|Irkutsk|Irkutsk|Irkoutsk|Irkutsk|Irkutsk|Irkutsk|伊尔库茨克
+c15|Владивосток|Vladivostok|Wladiwostok|Vladivostok|Vladivostok|Vladivostok|Vladivostok|符拉迪沃斯托克
+c16|Хабаровск|Khabarovsk|Chabarowsk|Khabarovsk|Jabárovsk|Chabarovsk|Khabarovsk|哈巴罗夫斯克
+day1|Пн|Mon|Mo|lun.|lun|lun|seg|周一
+day2|Вт|Tue|Di|mar.|mar|mar|ter|周二
+day3|Ср|Wed|Mi|mer.|mié|mer|qua|周三
+day4|Чт|Thu|Do|jeu.|jue|gio|qui|周四
+day5|Пт|Fri|Fr|ven.|vie|ven|sex|周五
+day6|Сб|Sat|Sa|sam.|sáb|sab|sáb|周六
+day7|Вс|Sun|So|dim.|dom|dom|dom|周日
+noImage|Нет|None|Kein Bild|Aucune|Ninguna|Nessuna|Nenhuma|无
+fileError|Не удалось открыть файл|Cannot open file|Datei nicht lesbar|Fichier illisible|No se puede abrir el archivo|File non leggibile|Erro ao abrir o arquivo|无法打开文件
+offline|Прогноз офлайн|Offline forecast|Offline-Vorhersage|Prévisions hors ligne|Pronóstico sin conexión|Previsioni offline|Previsão offline|离线预报
+extra|Дополнительные данные|Extra information|Weitere Angaben|Données supplémentaires|Datos adicionales|Dati aggiuntivi|Dados adicionais|附加信息
+journal|Журнал обновления|Update history|Updateverlauf|Historique météo|Historial del tiempo|Registro meteo|Histórico do tempo|更新记录
+rangeQ|На сколько дней загружать прогноз?|How many days should be saved?|Wie viele Tage sollen gespeichert werden?|Combien de jours faut-il enregistrer ?|¿Cuántos días se guardarán?|Quanti giorni salvare?|Quantos dias deseja salvar?|下载几天的天气预报？
+days1|1 день|1 day|1 Tag|1 jour|1 día|1 giorno|1 dia|1 天
+days3|3 дня|3 days|3 Tage|3 jours|3 días|3 giorni|3 dias|3 天
+days5|5 дней|5 days|5 Tage|5 jours|5 días|5 giorni|5 dias|5 天
+days7|7 дней|7 days|7 Tage|7 jours|7 días|7 giorni|7 dias|7 天
+today|Только сегодня|Today only|Nur heute|Aujourd’hui seulement|Solo hoy|Solo oggi|Só hoje|仅今天
+incl|На %s, включая сегодня|%s including today|%s ab heute|%s, aujourd’hui inclus|%s desde hoy|%s da oggi|%s a partir de hoje|%s（含今天）
+eco|Экономить заряд|Save battery|Akku schonen|Économiser la batterie|Ahorrar batería|Risparmio energetico|Economizar bateria|省电模式
+firstRetry|Первый повтор через 15 минут.|First retry after 15 minutes.|Erster Versuch nach 15 Minuten.|Nouvel essai après 15 minutes.|Primer reintento tras 15 minutos.|Primo tentativo dopo 15 minuti.|Nova tentativa após 15 minutos.|15 分钟后首次重试。
+grow|При новых сбоях пауза растёт до %s.|Further failures extend the wait to %s.|Bei Fehlern steigt die Pause auf %s.|En cas d’échec, délai jusqu’à %s.|Si falla, la espera aumenta hasta %s.|Dopo altri errori si attende fino a %s.|Em caso de falha, a pausa chega a %s.|若仍失败，间隔逐渐延长至 %s。
+disabledEco|Экономия заряда отключена.|Battery saving is off.|Energiesparen ist aus.|Économie de batterie désactivée.|Ahorro de batería desactivado.|Risparmio energetico disattivato.|Economia de bateria desativada.|省电模式已关闭。
+constantRetry|Повторные попытки каждые 15 минут.|Retry every 15 minutes.|Neuer Versuch alle 15 Minuten.|Nouvel essai toutes les 15 minutes.|Reintentar cada 15 minutos.|Riprova ogni 15 minuti.|Tentar novamente a cada 15 minutos.|每 15 分钟重试一次。
+savedForecast|Сохранённый прогноз|Saved forecast|Gespeicherte Vorhersage|Prévisions enregistrées|Pronóstico guardado|Previsioni salvate|Previsão salva|已保存的预报
+untilTime|до |until |bis |jusqu’au |hasta |fino al |até |截至 
+charge|Заряд батареи|Battery level|Akkustand|Niveau de batterie|Nivel de batería|Livello batteria|Nível da bateria|电池电量
+rightCharge|Процент и значок справа|Percent and icon on the right|Prozent und Symbol rechts|Pourcentage et icône à droite|Porcentaje e icono a la derecha|Percentuale e icona a destra|Porcentagem e ícone à direita|右侧显示百分比和图标
+centerCharge|Процент рядом со статусом|Percent beside lock status|Prozent beim Sperrstatus|Pourcentage près du statut|Porcentaje junto al estado|Percentuale accanto allo stato|Porcentagem junto ao estado|状态旁显示百分比
+hideCharge|Не показывать|Hide battery|Ausblenden|Masquer|Ocultar|Nascondi|Ocultar|不显示
+solar|Восход и закат|Sunrise and sunset|Sonnenauf- und -untergang|Lever et coucher du soleil|Amanecer y atardecer|Alba e tramonto|Nascer e pôr do sol|日出和日落
+lastUpdate|Последнее обновление|Last update|Letztes Update|Dernière mise à jour|Última actualización|Ultimo aggiornamento|Última atualização|上次更新时间
+autoSave|Настройки сохраняются сразу.|Changes are saved immediately.|Änderungen werden sofort gespeichert.|Modifications enregistrées aussitôt.|Los cambios se guardan al instante.|Le modifiche si salvano subito.|Alterações salvas imediatamente.|更改将立即保存。
+bRight|Заряд справа|Battery right|Akku rechts|Batterie à droite|Batería derecha|Batteria a destra|Bateria à direita|右侧电量
+bCenter|Заряд в центре|Battery centered|Akku mittig|Batterie centrée|Batería centrada|Batteria al centro|Bateria no centro|居中电量
+sShort|Восход, закат|Sunrise, sunset|Sonne|Soleil|Sol|Sole|Sol|日出日落
+uShort|Обновление|Update|Update|Mise à jour|Actualización|Aggiornamento|Atualização|更新时间
+nothing|Ничего не выбрано|None selected|Nichts ausgewählt|Aucun choix|Sin selección|Nessuna selezione|Nada selecionado|未选择
+count|Записей|Entries|Einträge|Entrées|Registros|Voci|Registros|记录数
+noHistory|Журнал пока пуст|No updates yet|Noch keine Einträge|Historique vide|Sin actualizaciones|Nessun aggiornamento|Histórico vazio|暂无更新记录
+scheduled|По расписанию|Scheduled|Geplant|Planifiée|Programada|Pianificato|Programada|定时
+retry|Повторная попытка|Retry|Wiederholung|Nouvel essai|Reintento|Nuovo tentativo|Nova tentativa|重试
+byHand|Вручную|Manual|Manuell|Manuelle|Manual|Manuale|Manual|手动
+logOK|Обновлено|Updated|Aktualisiert|Météo à jour|Actualizado|Aggiornato|Atualizado|已更新
+logNET|Нет доступа к сети|Network unavailable|Kein Netz|Réseau indisponible|Red no disponible|Rete non disponibile|Sem rede|网络不可用
+logTIME|Сервер не ответил|Timed out|Zeitlimit erreicht|Délai dépassé|Tiempo agotado|Tempo scaduto|Tempo esgotado|请求超时
+logDNS|Ошибка DNS|DNS error|DNS-Fehler|Erreur DNS|Error DNS|Errore DNS|Erro de DNS|DNS 错误
+logTLS|Ошибка TLS|TLS error|TLS-Fehler|Erreur TLS|Error TLS|Errore TLS|Erro de TLS|TLS 错误
+logLIMIT|Лимит запросов|Too many requests|Zu viele Anfragen|Trop de requêtes|Muchas solicitudes|Troppe richieste|Muitas solicitações|请求过多
+logSERVER|Ошибка сервера|Server error|Serverfehler|Erreur du serveur|Error del servidor|Errore del server|Erro no servidor|服务器错误
+logJSON|Ошибка JSON|Invalid JSON|Ungültiges JSON|JSON invalide|JSON no válido|JSON non valido|JSON inválido|JSON 无效
+logDATA|Неверные данные|Invalid data|Ungültige Daten|Données invalides|Datos no válidos|Dati non validi|Dados inválidos|数据无效
+logSAVE|Ошибка записи|Save failed|Speicherfehler|Échec d’écriture|Error al guardar|Salvataggio fallito|Falha ao salvar|保存失败
+logSTOP|Прервано|Interrupted|Abgebrochen|Interrompu|Interrumpido|Interrotto|Interrompido|已中断
+logUNKNOWN|Причина неизвестна|Unknown cause|Ursache unbekannt|Cause inconnue|Causa desconocida|Causa ignota|Causa desconhecida|原因未知
