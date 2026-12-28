@@ -44,7 +44,7 @@ InkWeather operates as a sleep/lock screen. It does not update when the e-reader
 
 ## Installation
 
-1. Use [InkWeather-v1.1.1.xtapp](InkWeather-v1.1.1.xtapp) from the project root or download the package from the [latest release](https://github.com/Oleg16RUS/InkWeather/releases/latest).
+1. Download the package from the [latest release](https://github.com/Oleg16RUS/InkWeather/releases/latest).
 2. Copy the file to the root of your e-reader's memory card.
 3. Open the package in **All Files** on the device and confirm installation.
 4. Ensure the device's date, time and Wi-Fi network are configured correctly.
